@@ -1,3 +1,4 @@
+import Image from "next/image";
 import CtaButton from "./CtaButton";
 
 export default function Header() {
@@ -5,9 +6,13 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-border-color/80 bg-background/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
         <div className="flex items-center gap-2">
-          <span className="flex h-8 w-8 items-center justify-center rounded bg-lime text-black font-black text-sm">
-            FR
-          </span>
+          <Image
+            src="/logo.png"
+            alt="Flat Rate Master logo"
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded"
+          />
           <span className="text-lg font-black tracking-tight text-white">
             Flat Rate<span className="text-lime">Master</span>
           </span>
