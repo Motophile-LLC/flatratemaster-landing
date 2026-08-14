@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import LeakageCalculator from "@/components/LeakageCalculator";
 import Features from "@/components/Features";
 import FinalCta from "@/components/FinalCta";
+import MerchCta from "@/components/MerchCta";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
         <LeakageCalculator />
         <Features />
         <FinalCta />
+        <MerchCta />
       </main>
       <Footer />
     </>
