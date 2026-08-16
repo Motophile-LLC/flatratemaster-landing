@@ -27,7 +27,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Authentication
 
-This project does **not** implement authentication. All CTA buttons link out to the existing app at `https://app.motophileusa.com`, which handles Google SSO via Clerk. See `src/lib/constants.ts`.
+This project does **not** implement authentication. All CTA buttons link out to the existing app at `https://app.flatratemaster.com`, which handles Google SSO via Clerk. See `src/lib/constants.ts`.
 
 ## Analytics
 

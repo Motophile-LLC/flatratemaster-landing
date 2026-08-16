@@ -1,4 +1,4 @@
-export const APP_URL = "https://app.motophileusa.com";
+export const APP_URL = "https://app.flatratemaster.com";
 
 /**
  * Builds the CTA destination URL, forwarding a `?ref=` referral code (if
