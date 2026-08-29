@@ -9,15 +9,16 @@ export default function FinalCta() {
           <span className="text-lime">Your Money.</span>
         </h2>
         <p className="mt-4 text-lg text-white/60">
-          It takes one Google login to start tracking what the house owes
+          It takes one Google or Apple login to start tracking what the house owes
           you. No paperwork. No shop buy-in required.
         </p>
         <div className="mt-8 flex justify-center">
           <CtaButton size="lg" variant="lime" trackLabel="final_cta">
-            Reclaim Your Pay &ndash; Log in with Google
+            Reclaim Your Pay &ndash; Log in with Google / Apple
           </CtaButton>
         </div>
       </div>
     </section>
   );
 }
+

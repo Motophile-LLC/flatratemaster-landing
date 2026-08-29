@@ -156,7 +156,7 @@ export default function LeakageCalculator() {
 
           <div className="mt-6 flex justify-center">
             <CtaButton size="lg" variant="lime" trackLabel="calculator_result">
-              Stop the Bleed &ndash; Start Free with Google SSO
+              Stop the Bleed &ndash; Start Free with Google / Apple SSO
             </CtaButton>
           </div>
         </div>

@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { getSignUpUrl } from "@/lib/constants";
 import { ANALYTICS_EVENTS, trackEvent } from "@/lib/analytics";
 import GoogleIcon from "./GoogleIcon";
+import AppleIcon from "./AppleIcon";
 
 type CtaButtonProps = {
   children: ReactNode;
@@ -51,9 +52,14 @@ function CtaButtonInner({
       className={`inline-flex items-center justify-center gap-2 rounded-lg font-extrabold uppercase tracking-tight transition-transform duration-150 active:scale-95 hover:scale-[1.02] ${colorClasses} ${sizeClasses} ${className}`}
     >
       {showIcon && (
-        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white p-0.5 shrink-0">
-          <GoogleIcon className="h-4 w-4" />
-        </span>
+        <div className="flex gap-1 shrink-0">
+          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white p-0.5">
+            <GoogleIcon className="h-4 w-4" />
+          </span>
+          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white p-0.5">
+            <AppleIcon className="h-4 w-4 text-black" />
+          </span>
+        </div>
       )}
       {children}
     </a>
@@ -94,11 +100,17 @@ function CtaButtonFallback({
       className={`inline-flex items-center justify-center gap-2 rounded-lg font-extrabold uppercase tracking-tight transition-transform duration-150 active:scale-95 hover:scale-[1.02] ${colorClasses} ${sizeClasses} ${className}`}
     >
       {showIcon && (
-        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white p-0.5 shrink-0">
-          <GoogleIcon className="h-4 w-4" />
-        </span>
+        <div className="flex gap-1 shrink-0">
+          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white p-0.5">
+            <GoogleIcon className="h-4 w-4" />
+          </span>
+          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white p-0.5">
+            <AppleIcon className="h-4 w-4 text-black" />
+          </span>
+        </div>
       )}
       {children}
     </a>
   );
 }
+

@@ -23,7 +23,7 @@ export default function Header() {
           trackLabel="header_nav"
           className="hidden sm:inline-flex"
         >
-          Log in with Google
+          Log in with Google / Apple
         </CtaButton>
         <CtaButton
           size="md"
@@ -38,3 +38,4 @@ export default function Header() {
     </header>
   );
 }
+

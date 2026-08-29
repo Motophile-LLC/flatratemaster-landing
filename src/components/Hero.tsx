@@ -29,13 +29,14 @@ export default function Hero() {
 
         <div className="mt-2 flex flex-col items-center gap-3">
           <CtaButton size="lg" variant="lime" trackLabel="hero_primary">
-            Reclaim Your Pay &ndash; Log in with Google
+            Reclaim Your Pay &ndash; Log in with Google / Apple
           </CtaButton>
           <span className="text-xs text-white/40">
-            No credit card. No shop admin approval. Just your Google account.
+            No credit card. No shop admin approval. Just your Google or Apple account.
           </span>
         </div>
       </div>
     </section>
   );
 }
+
