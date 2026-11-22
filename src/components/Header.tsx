@@ -1,41 +1,64 @@
 import Image from "next/image";
 import CtaButton from "./CtaButton";
+import { getSignInUrl } from "@/lib/constants";
+
+const NAV_LINKS = [
+  { label: "How It Works", href: "#how-it-works" },
+  { label: "Features", href: "#features" },
+  { label: "Install", href: "#install" },
+  { label: "Pricing", href: "#pricing" },
+] as const;
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-border-color/80 bg-background/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-        <div className="flex items-center gap-2">
+    <header className="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/90 backdrop-blur">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+        <a
+          href="#"
+          className="flex shrink-0 items-center gap-2.5 rounded-lg py-1"
+        >
           <Image
             src="/logo.png"
             alt="Flat Rate Master logo"
-            width={32}
-            height={32}
-            className="h-8 w-8 rounded"
+            width={36}
+            height={36}
+            priority
+            className="h-9 w-9 rounded-lg object-contain"
           />
-          <span className="text-lg font-black tracking-tight text-white">
-            Flat Rate<span className="text-lime">Master</span>
+          <span className="text-lg font-extrabold tracking-tight text-slate-50">
+            Flat Rate <span className="text-blue-400">Master</span>
           </span>
+        </a>
+
+        <nav aria-label="Primary" className="hidden items-center gap-6 md:flex">
+          {NAV_LINKS.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="rounded-md px-1 py-1.5 text-sm font-medium text-slate-300 transition-colors hover:text-white"
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="flex items-center gap-2 sm:gap-3">
+          <a
+            href={getSignInUrl()}
+            className="hidden min-h-11 items-center rounded-xl px-3 py-2 text-sm font-semibold text-slate-300 transition-colors hover:bg-slate-900 hover:text-white sm:inline-flex"
+          >
+            Sign In
+          </a>
+          <CtaButton
+            size="md"
+            variant="primary"
+            showIcon={false}
+            trackLabel="header_nav"
+          >
+            Start Free Trial
+          </CtaButton>
         </div>
-        <CtaButton
-          size="md"
-          variant="lime"
-          trackLabel="header_nav"
-          className="hidden sm:inline-flex"
-        >
-          Log in with Google / Apple
-        </CtaButton>
-        <CtaButton
-          size="md"
-          variant="lime"
-          trackLabel="header_nav_mobile"
-          showIcon={false}
-          className="sm:hidden !px-4 !py-2 !text-sm"
-        >
-          Log In
-        </CtaButton>
       </div>
     </header>
   );
 }
-

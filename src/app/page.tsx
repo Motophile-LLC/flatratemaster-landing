@@ -1,10 +1,10 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
-import LeakageCalculator from "@/components/LeakageCalculator";
-import VideoEmbed from "@/components/VideoEmbed";
+import HowItWorks from "@/components/HowItWorks";
 import Features from "@/components/Features";
+import InstallGuide from "@/components/InstallGuide";
+import Pricing from "@/components/Pricing";
 import FinalCta from "@/components/FinalCta";
-import MerchCta from "@/components/MerchCta";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -13,11 +13,11 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <LeakageCalculator />
-        <VideoEmbed />
+        <HowItWorks />
         <Features />
+        <InstallGuide />
+        <Pricing />
         <FinalCta />
-        <MerchCta />
       </main>
       <Footer />
     </>

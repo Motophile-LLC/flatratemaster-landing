@@ -1,27 +1,61 @@
 import Image from "next/image";
+import { APP_URL, getSignInUrl, MOTOPHILE_MERCH_URL } from "@/lib/constants";
 
 export default function Footer() {
   const year = new Date().getFullYear();
+
   return (
-    <footer className="px-4 py-10 sm:px-6">
-      <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 text-center text-sm text-white/40">
-        <div className="flex items-center gap-2">
+    <footer className="bg-slate-950 px-4 py-10 sm:px-6">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 sm:flex-row">
+        <div className="flex items-center gap-2.5">
           <Image
             src="/logo.png"
             alt="Flat Rate Master logo"
-            width={24}
-            height={24}
-            className="h-6 w-6 rounded"
+            width={28}
+            height={28}
+            className="h-7 w-7 rounded-md object-contain"
           />
-          <span className="font-bold text-white/60">
-            Flat Rate<span className="text-lime">Master</span>
-          </span>
+          <div className="text-sm">
+            <span className="font-bold text-slate-200">
+              Flat Rate <span className="text-blue-400">Master</span>
+            </span>
+            <p className="text-xs text-slate-400">
+              &copy; {year} Flat Rate Master &middot; By Motophile LLC
+            </p>
+          </div>
         </div>
-        <p>
-          &copy; {year} Flat Rate Master. Built by techs who got tired of
-          getting shorted.
-        </p>
-        <p className="text-xs text-white/30">By Motophile LLC</p>
+
+        <nav
+          aria-label="Footer"
+          className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate-300"
+        >
+          <a href={APP_URL} className="transition-colors hover:text-white">
+            Open App
+          </a>
+          <a
+            href={getSignInUrl()}
+            className="transition-colors hover:text-white"
+          >
+            Sign In
+          </a>
+          <a
+            href="#how-it-works"
+            className="transition-colors hover:text-white"
+          >
+            How It Works
+          </a>
+          <a href="#pricing" className="transition-colors hover:text-white">
+            Pricing
+          </a>
+          <a
+            href={MOTOPHILE_MERCH_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-white"
+          >
+            Motophile USA Merch
+          </a>
+        </nav>
       </div>
     </footer>
   );

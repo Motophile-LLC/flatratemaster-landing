@@ -8,8 +8,8 @@
  */
 
 export const ANALYTICS_EVENTS = {
-  ROI_CALCULATOR_USED: "ROI Calculator Used",
   GOOGLE_SSO_CLICKED: "Google SSO Clicked",
+  SIGN_IN_CLICKED: "Sign In Clicked",
 } as const;
 
 export type AnalyticsEventName =

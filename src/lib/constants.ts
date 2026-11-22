@@ -1,4 +1,5 @@
 export const APP_URL = "https://app.flatratemaster.com";
+export const MOTOPHILE_MERCH_URL = "https://motophileusa.com";
 
 /**
  * Builds the CTA destination URL, forwarding a `?ref=` referral code (if
@@ -9,4 +10,8 @@ export const APP_URL = "https://app.flatratemaster.com";
 export function getSignUpUrl(refCode?: string | null): string {
   if (!refCode) return `${APP_URL}/sign-up`;
   return `${APP_URL}/sign-up?ref=${encodeURIComponent(refCode)}`;
+}
+
+export function getSignInUrl(): string {
+  return `${APP_URL}/sign-in`;
 }

@@ -15,34 +15,35 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://flatratemaster.com"),
-  title: "Flat Rate Master | Stop Letting The House Steal Your Flagged Hours",
+  title: "Flat Rate Master | Track Your Flagged Hours & Audit Every Paycheck",
   description:
-    "100% Local-First RO Tracker & Vision AI for flat-rate techs. Scan ROs, audit your pay period, and keep your hours off the shop's servers.",
+    "Built for flat-rate technicians. Snap or log ROs in seconds, track your pay period privately on your phone, and audit your shop pay sheet before payday. Free 14-day Pro trial.",
   keywords: [
     "flat rate tracker",
     "RO scanner",
     "flagged hours",
     "auto technician pay",
-    "flat rate calculator",
+    "flat rate pay audit",
+    "repair order tracker",
   ],
   openGraph: {
-    title: "Flat Rate Master | Stop Letting The House Steal Your Flagged Hours",
+    title: "Flat Rate Master | Track Your Flagged Hours & Audit Every Paycheck",
     description:
-      "100% Local-First RO Tracker & Vision AI. Stored on your phone. Zero corporate spyware.",
+      "Snap or log ROs in seconds, track your pay period privately on your phone, and audit your shop pay sheet before payday. Free 14-day Pro trial.",
     url: "https://flatratemaster.com",
     siteName: "Flat Rate Master",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Flat Rate Master | Stop Letting The House Steal Your Flagged Hours",
+    title: "Flat Rate Master | Track Your Flagged Hours & Audit Every Paycheck",
     description:
-      "100% Local-First RO Tracker & Vision AI. Stored on your phone. Zero corporate spyware.",
+      "Snap or log ROs in seconds, track your pay period privately on your phone, and audit your shop pay sheet before payday. Free 14-day Pro trial.",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#121212",
+  themeColor: "#0f172a",
   width: "device-width",
   initialScale: 1,
 };
@@ -58,6 +59,12 @@ export default function RootLayout({
       className={`dark ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:rounded-lg focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+        >
+          Skip to main content
+        </a>
         {children}
         <Analytics />
       </body>
