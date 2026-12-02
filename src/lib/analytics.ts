@@ -10,6 +10,8 @@
 export const ANALYTICS_EVENTS = {
   GOOGLE_SSO_CLICKED: "Google SSO Clicked",
   SIGN_IN_CLICKED: "Sign In Clicked",
+  HERO_VIDEO_UNMUTED: "Hero Video Unmuted",
+  HERO_VIDEO_REPLAYED: "Hero Video Replayed",
 } as const;
 
 export type AnalyticsEventName =
