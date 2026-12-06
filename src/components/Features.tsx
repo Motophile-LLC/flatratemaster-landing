@@ -59,9 +59,9 @@ const FEATURES: Array<{
   {
     icon: Wrench,
     tier: "Free",
-    title: "Bonus: Harley-Davidson JTC Labor Search",
+    title: "Tool Truck Links & Trade-Ready Tools",
     description:
-      "Wrenching on Harley-Davidson? Look up 2000–2025 Warranty (WR) and Customer Pay (CP) JTC labor times by year, model family, and system right inside the app, plus quick tool-truck links.",
+      "Quick access to Snap-on, Matco, Mac Tools, Cornwell, and Tech's Choice catalogs — plus optional trade add-ons you can enable anytime in Settings.",
   },
 ];
 

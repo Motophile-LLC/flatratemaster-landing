@@ -15,3 +15,11 @@ export function getSignUpUrl(refCode?: string | null): string {
 export function getSignInUrl(): string {
   return `${APP_URL}/sign-in`;
 }
+
+export function getPartnerApplyUrl(): string {
+  return `${APP_URL}/partner/apply`;
+}
+
+export function getPartnerPortalUrl(): string {
+  return `${APP_URL}/partner`;
+}

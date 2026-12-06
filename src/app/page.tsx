@@ -4,6 +4,7 @@ import HowItWorks from "@/components/HowItWorks";
 import Features from "@/components/Features";
 import InstallGuide from "@/components/InstallGuide";
 import Pricing from "@/components/Pricing";
+import PartnerSection from "@/components/PartnerSection";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 
@@ -17,6 +18,7 @@ export default function Home() {
         <Features />
         <InstallGuide />
         <Pricing />
+        <PartnerSection />
         <FinalCta />
       </main>
       <Footer />

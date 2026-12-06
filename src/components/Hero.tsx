@@ -23,7 +23,7 @@ export default function Hero() {
           <p className="max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
             Snap a photo of your RO in seconds, track your pay period privately
             on your phone, and audit your shop pay sheet before payday. Built
-            for auto, diesel, and powersports techs.
+            for auto, diesel, collision, marine, RV, and powersports techs.
           </p>
 
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center">

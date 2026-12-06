@@ -6,7 +6,7 @@ const FREE_FEATURES = [
   "Pay Period & private Pay Estimates",
   "Manual Pay Audit checkboxes & Unpaid RO .txt export",
   "Manual JSON Backup & Restore",
-  "Bonus: 2000–2025 Harley-Davidson JTC Labor Search",
+  "Tool distributor links & optional trade tools in Settings",
 ] as const;
 
 const PRO_FEATURES = [

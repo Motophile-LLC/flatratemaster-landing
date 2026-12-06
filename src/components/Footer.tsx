@@ -1,5 +1,11 @@
 import Image from "next/image";
-import { APP_URL, getSignInUrl, MOTOPHILE_MERCH_URL } from "@/lib/constants";
+import {
+  APP_URL,
+  getPartnerApplyUrl,
+  getPartnerPortalUrl,
+  getSignInUrl,
+  MOTOPHILE_MERCH_URL,
+} from "@/lib/constants";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -46,6 +52,18 @@ export default function Footer() {
           </a>
           <a href="#pricing" className="transition-colors hover:text-white">
             Pricing
+          </a>
+          <a
+            href={getPartnerApplyUrl()}
+            className="font-semibold text-emerald-400 transition-colors hover:text-emerald-300"
+          >
+            Become a Partner
+          </a>
+          <a
+            href={getPartnerPortalUrl()}
+            className="transition-colors hover:text-white"
+          >
+            Partner Portal
           </a>
           <a
             href={MOTOPHILE_MERCH_URL}

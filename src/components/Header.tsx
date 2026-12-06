@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { label: "Features", href: "#features" },
   { label: "Install", href: "#install" },
   { label: "Pricing", href: "#pricing" },
+  { label: "Partners", href: "#partners" },
 ] as const;
 
 export default function Header() {
