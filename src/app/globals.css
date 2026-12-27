@@ -53,3 +53,54 @@ body {
       radial-gradient(circle at 82% 28%, rgba(16, 185, 129, 0.1) 0%, transparent 42%);
   }
 }
+
+.faq-details > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.faq-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-details > summary::before {
+  content: "";
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  flex-shrink: 0;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  rotate: -45deg;
+  opacity: 0.75;
+}
+
+.faq-details[open] > summary::before {
+  rotate: 45deg;
+  opacity: 1;
+}
+
+.faq-details::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.faq-details:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-details > summary::before {
+    transition: rotate 0.2s ease-in-out, opacity 0.2s ease-in-out;
+  }
+
+  .faq-details::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}

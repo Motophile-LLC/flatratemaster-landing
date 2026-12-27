@@ -1,0 +1,43 @@
+# Flat Rate Master
+
+> Flat Rate Master is a mobile-first, local-first Progressive Web App (PWA) built by Motophile LLC that helps flat-rate technicians snap or log Repair Orders (ROs), track pay periods privately on their phone, and audit shop pay summary sheets line-by-line before payday so shorted or dropped hours never slip by.
+
+## Key Facts
+
+- **Maker / Legal Entity**: Motophile LLC
+- **Marketing Site**: https://flatratemaster.com
+- **Web App / PWA**: https://app.flatratemaster.com
+- **Support Email**: support@flatratemaster.com
+- **Platforms**: iOS (Safari → Add to Home Screen), Android (Chrome → Install app), Web (no App Store download required)
+- **Authentication**: Google SSO and Apple SSO (via Clerk; no app passwords)
+- **Payments**: Stripe (cancel anytime)
+- **Free Forever Tier ($0)**: Manual RO logging, searchable RO history, pay-period and private pay estimates, manual pay audit checkboxes, unpaid RO `.txt` export, manual JSON backup/restore, tool distributor links, and optional 2000–2025 Harley-Davidson JTC labor time lookup (2,391 WR/CP operations).
+- **Pro Pricing**: $7.99/month, $18.00/3 months ($6.00/mo), or $60.00/year ($5.00/mo).
+- **Free Trials**: 14-day free Pro trial with no credit card required (30-day free Pro trial with a coworker or partner referral code).
+- **Pro Features**: Photo RO Scanner (up to 5 pages/ticket), Photo Pay-Sheet Audit (AI OCR with discrepancy alerts), VIN AI Diagnostics (NHTSA decode, recalls, TSB search, photo & voice), and automatic daily AES-256-GCM encrypted cloud backups.
+- **Privacy & Storage**: Local-first IndexedDB storage on-device (works offline on the shop floor, completely separate from shop DMS servers). Dollar estimates stay hidden on the Home screen until tapping the logo.
+- **Supported Trades**: Automotive & Dealership, Heavy-Duty Diesel & Fleet, Collision / Auto Body & Paint, Marine & RV, and Powersports (including optional Harley-Davidson JTC).
+
+## Pages
+
+- [Home](https://flatratemaster.com/): Product overview, 26-second demo walkthrough, features, phone install guide, pricing, partner program, and FAQ.
+- [Flat-Rate Pay-Sheet Audit Guide](https://flatratemaster.com/flat-rate-pay-audit): Step-by-step guide to auditing a flat-rate pay sheet and catching shorted, dropped, or overpaid hours.
+- [Supported Trades](https://flatratemaster.com/trades): Overview of flat-rate workflows across every trade.
+- [Automotive & Dealership Techs](https://flatratemaster.com/trades/automotive): Tracking customer-pay, warranty, internal, and carryover ROs in dealership bays.
+- [Heavy-Duty Diesel & Fleet Techs](https://flatratemaster.com/trades/diesel): Multi-week carryovers, aftertreatment/warranty time cuts, and offline yard tracking.
+- [Collision, Auto Body & Paint Techs](https://flatratemaster.com/trades/collision): Tracking supplements, teardowns, and split body/paint/frame tickets.
+- [Marine & RV Techs](https://flatratemaster.com/trades/marine-rv): Seasonal rushes, lot/dock offline logging, and warranty hold tracking.
+- [Powersports & Harley-Davidson Techs](https://flatratemaster.com/trades/powersports): WR vs. CP billing accuracy plus free built-in 2000–2025 Harley-Davidson JTC labor time search.
+
+## App, Partner Program & Policies
+
+- [Launch App / Sign Up](https://app.flatratemaster.com/sign-up): Start free or activate a 14-day no-card Pro trial.
+- [Pricing & Upgrade](https://app.flatratemaster.com/upgrade): View plans, apply a referral code, or manage a subscription.
+- [Partner Program Application](https://app.flatratemaster.com/partner/apply): Recurring commissions for tool truck reps, parts drivers, shop leads, and tech creators.
+- [Privacy Policy](https://app.flatratemaster.com/privacy)
+- [Terms of Service](https://app.flatratemaster.com/terms)
+- [Refund & Cancellation Policy](https://app.flatratemaster.com/refund)
+
+## Full Reference
+
+- [Complete Documentation (llms-full.txt)](https://flatratemaster.com/llms-full.txt): Detailed features, pricing matrix, audit workflow, trade guides, security architecture, FAQ, and partner program overview.

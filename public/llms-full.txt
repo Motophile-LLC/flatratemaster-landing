@@ -1,0 +1,150 @@
+# Flat Rate Master — Complete Reference
+
+> Flat Rate Master (operated by Motophile LLC) is a mobile-first, local-first Progressive Web App (PWA) built for flat-rate technicians across automotive, diesel, collision, marine, RV, and powersports shops. Technicians snap or log Repair Orders (ROs), track pay periods privately on their phone, and audit shop pay summary sheets line-by-line before payday so shorted or dropped hours never slip by.
+
+- **Marketing Website**: https://flatratemaster.com
+- **Web App / PWA**: https://app.flatratemaster.com
+- **Support Email**: support@flatratemaster.com
+- **Legal Entity**: Motophile LLC
+- **Shop Buy-In Required**: No — runs independently on the technician's phone with zero DMS integration required.
+
+---
+
+## 1. Plans, Pricing & Free Trials
+
+| Feature | Free Forever ($0) | Pro ($7.99/mo · $18/3mo · $60/yr) |
+|---|---|---|
+| Manual RO logging (multi-event, multi-line) | Included | Included |
+| Searchable RO History (by RO #, customer, vehicle) | Included | Included |
+| Weekly / Bi-weekly / Semi-monthly / Monthly pay periods | Included | Included |
+| Private Pay Estimates (dollars hidden until tapping logo) | Included | Included |
+| Unpaid RO list with PAST DUE & 0.00-hr badges | Included | Included |
+| Unpaid RO `.txt` export | Included | Included |
+| Manual Pay Audit checkboxes | Included | Included |
+| Manual JSON Backup & Restore | Included | Included |
+| Tool distributor links (Snap-on, Matco, Mac, Cornwell, Tech's Choice) | Included | Included |
+| Optional 2000–2025 Harley-Davidson JTC labor time search (2,391 ops) | Included | Included |
+| Multi-page Photo RO Scanner (up to 5 pages/ticket, AI OCR) | — | Included |
+| Photo Pay-Sheet Audit (AI OCR, auto-rotate, discrepancy flags) | — | Included |
+| VIN-based AI Diagnostics (NHTSA decode, recalls, TSBs, photo & voice) | — | Included |
+| Automatic daily AES-256-GCM Encrypted Cloud Backup (Merge/Replace) | — | Included |
+
+### Trial Terms
+- **Standard Trial**: 14-day free Pro trial. No credit card required. You are never automatically charged when the trial ends.
+- **Referred Trial**: 30-day free Pro trial when signing up via a coworker or partner referral link/code. No credit card required.
+- **Billing**: Managed via Stripe Billing Portal. Cancel anytime; access continues through the end of the current paid cycle.
+- **Refund Policy**: Full details at https://app.flatratemaster.com/refund (billing error or duplicate charge requests reviewed within 7 days via support@flatratemaster.com).
+
+---
+
+## 2. How the 5-Step Pay-Sheet Audit Works
+
+1. **Set pay period range**: Open Audit and choose Start Date and End Date, or use the Current, Previous, or 2 ago quick presets computed from Settings.
+2. **Capture pay summary sheet**:
+   - *Free mode*: Check off paid events manually in the Event Checklist.
+   - *Pro mode*: Tap Capture Pay Summary Sheet and photograph one flat page per photo (including any printed Totals row).
+3. **Extract & verify totals (Pro)**: Tap Compare Hours. Flat Rate Master auto-rotates sideways pages and extracts every RO line using AI OCR so users can zoom, review, and confirm scanned numbers against printed sheet totals.
+4. **Compare line-by-line with logged ROs**: Tap Compare with Log to classify every item into one of five statuses:
+   - `Match` — Sheet hours match logged hours.
+   - `Short-paid` — Sheet paid fewer hours than logged (actionable discrepancy).
+   - `Overpaid` — Sheet paid more hours than logged.
+   - `Not in log` — Appears on the pay sheet but was not logged yet (includes 1-tap add).
+   - `Not on sheet` — Logged in the app as unpaid/expected but missing from the pay summary sheet.
+5. **Reconcile before payroll closes**: Bring exact RO numbers and hour differences to the service desk or payroll office, or export the unpaid RO `.txt` summary straight from Home.
+
+### Common Flat-Rate Paycheck Leaks Caught by Audits
+- Dropped carryover ROs waiting on backordered parts across pay periods
+- Shaved warranty or aftertreatment/diagnostic hours
+- Missing add-on lines on multi-line A/B/C/D tickets
+- Split-ticket misallocations between technicians or departments
+- Dropped collision/body/paint insurance supplement hours
+- Zero-hour lines buried on final invoices
+- Transposed or miskeyed RO numbers on payroll reports
+
+---
+
+## 3. Core Capabilities
+
+### Photo RO Scanner (Pro)
+- Capture up to 5 photos of a multi-page paper repair order.
+- Handles handwriting and shop lighting.
+- Automatically populates RO Number, Customer, Vehicle, Service Advisor, Date, VIN, DTCs, Customer Concern, Events, and Labor Lines with flat-rate hours.
+
+### Private Pay Tracking (Free)
+- The Home screen pay-period card shows only RO count and paid hours so coworkers walking past a toolbox cannot see dollar earnings.
+- Tapping the Flat Rate Master logo opens the private Pay Estimate popup.
+- Supports Weekly, Bi-weekly, Semi-monthly, and Monthly pay cycles.
+- Tags past-due unpaid ROs from prior pay periods automatically.
+- Shows warning badges on ROs containing 0.00-hour events.
+
+### AI Diagnostic Assistant (Pro)
+- Enter or scan a 17-character VIN for NHTSA VIN decode and active recall lookups.
+- TSB search, step-by-step diagnostic test trees, photo and voice input, recent RO import, and saved case history.
+
+### Optional Harley-Davidson JTC Labor Time Lookup (Free)
+- Enabled in Settings → Your Info → "I work on Harley-Davidsons".
+- Covers 2,391 Warranty (WR) and Customer Pay (CP) labor operations across 2000–2025 models (plus earlier two-digit year entries and 2026+ fallback).
+- Filter by Year, Model Family, System/Category, and keyword Search All.
+- Accessible directly inside saved work orders with Harley-Davidson VINs (`1HD`, `5HD`, `932`, `MEG`, `MLY`).
+
+---
+
+## 4. Privacy, Security & Architecture
+
+- **Local-First Storage**: Repair Orders, audit sessions, and settings are stored on the user's device in IndexedDB (`ro-audit-db`) and `localStorage`, scoped per user to protect shared-device privacy.
+- **Offline Support**: Lightweight Service Worker caches core app routes and optional Harley JTC data for fast loading on shop floors, boatyards, and RV lots with weak cell/Wi-Fi signal.
+- **Encrypted Cloud Backup (Pro)**: Backups are gzip-compressed and encrypted inside the browser with AES-256-GCM before upload to private cloud storage (keeps last 3 backups). Supports both Merge (keep local data) and Replace restore modes.
+- **Authentication**: Google SSO and Apple SSO via Clerk. Flat Rate Master does not store passwords.
+- **Billing**: Handled securely by Stripe; Motophile LLC never stores full credit card numbers.
+
+---
+
+## 5. PWA Installation (No App Store Required)
+
+- **iPhone / iPad (Safari required)**: Open `https://app.flatratemaster.com` in Safari → sign in with Apple or Google → tap **Share** → **Add to Home Screen** → **Add**.
+- **Android (Chrome)**: Open `https://app.flatratemaster.com` in Chrome → sign in with Google → tap **3-dot Menu** → **Install app** (or **Add to Home screen**) → **Install**.
+
+---
+
+## 6. Supported Trades
+
+- **Automotive & Dealership Technicians**: https://flatratemaster.com/trades/automotive
+- **Heavy-Duty Diesel & Fleet Technicians**: https://flatratemaster.com/trades/diesel
+- **Collision, Auto Body & Paint Technicians**: https://flatratemaster.com/trades/collision
+- **Marine & RV Technicians**: https://flatratemaster.com/trades/marine-rv
+- **Powersports & Harley-Davidson Technicians**: https://flatratemaster.com/trades/powersports
+
+---
+
+## 7. Referrals & B2B Partner Program
+
+- **Tech-to-Tech (P2P) Referrals**: Inside Settings → Refer & Earn, every tech gets a personal invite link, code, and shop QR. Invited coworkers receive a 30-day free Pro trial (no card required). Referring 3 paying technicians in a calendar year earns 3 months of Pro free; 6 paying technicians earns 1 full year of Pro free.
+- **B2B Partner Program**: Built for tool truck reps (Snap-on, Matco, Mac Tools, Cornwell), parts drivers, shop leads, and working-tech creators. Partners get recurring cash commissions, a unique referral link giving techs a 30-day free Pro trial, printable QR flyers, a ready-to-post social media kit, and digital agreement + encrypted W-9 onboarding inside the Partner Portal. Apply at https://app.flatratemaster.com/partner/apply.
+
+---
+
+## 8. Frequently Asked Questions
+
+**What is Flat Rate Master and how does it work?**
+Flat Rate Master is a mobile-first, local-first web app (PWA) built by Motophile LLC for flat-rate technicians. You snap a photo of your paper Repair Order (RO) or log hours manually in seconds, track your current pay period privately on your phone, and audit your shop pay summary sheet line-by-line before payday so shorted or dropped hours never slip by. Pro also includes VIN-based AI Diagnostics and encrypted daily cloud backups.
+
+**How much does Flat Rate Master cost?**
+Manual RO logging, searchable RO history, pay-period and private pay estimates, manual pay audit checkboxes, unpaid RO .txt export, manual JSON backup/restore, tool distributor links, and optional Harley-Davidson JTC labor time search are Free Forever. Flat Rate Master Pro is $7.99/month, $18.00/3 months ($6.00/mo), or $60.00/year ($5.00/mo). Every new account includes a 14-day free Pro trial with no credit card required — or a 30-day free Pro trial when signing up with a coworker or partner referral code.
+
+**Do I need my shop or dealership's permission to use it?**
+No. Flat Rate Master runs independently on your own phone and does not connect to or require access from your shop's DMS or payroll software. Your repair orders are stored locally on your device first, completely separate from shop servers.
+
+**How does the Photo Pay-Sheet Audit catch shorted hours?**
+At the end of your pay period, take one flat photo per page of your shop's printed or screen-displayed pay summary sheet (including any totals row). Flat Rate Master auto-rotates sideways pages, extracts each RO line with AI OCR, checks your numbers against your logged ROs, and flags every line as Match, Short-paid, Overpaid, Not in log (with 1-tap add), or Not on sheet so you can bring exact discrepancies to your service desk before payroll closes.
+
+**Is my pay rate and RO history kept private and secure?**
+Yes. Your ROs, labor hours, and pay-rate settings live locally in your browser's IndexedDB on your phone first — working fast even with weak bay Wi-Fi. Dollar totals stay hidden on the Home screen until you tap the Flat Rate Master logo, so coworkers walking past your toolbox never see what you make. When Pro Cloud Backup is enabled, your backup archive is encrypted inside your browser with AES-256-GCM before upload. Sign-in uses Google or Apple SSO via Clerk, and billing is handled by Stripe.
+
+**Which flat-rate trades does Flat Rate Master support?**
+Flat Rate Master works for any technician paid flat-rate hours, including Automotive & Dealership techs, Heavy-Duty Diesel & Fleet techs, Collision / Auto Body & Paint techs, Marine & RV techs, and Powersports techs. If you enable "I work on Harley-Davidsons" in Settings, you also unlock a free 2000–2025 Harley-Davidson JTC labor time search covering 2,391 Warranty (WR) and Customer Pay (CP) operations.
+
+**How do I install Flat Rate Master on iPhone or Android without an app store?**
+On iPhone or iPad, open app.flatratemaster.com in Safari, sign in with Apple or Google, then tap Share → Add to Home Screen → Add. On Android, open app.flatratemaster.com in Chrome, sign in with Google, then tap the 3-dot Menu → Install app (or Add to Home screen) → Install.
+
+**How do referral rewards and the Tool Truck Partner Program work?**
+Every technician can share a personal referral code from Settings → Refer & Earn: invited coworkers get a 30-day free Pro trial (no card needed), and referring 3 paying techs in a calendar year earns 3 months of Pro free (6 paying techs earns 1 full year free). Tool truck reps, parts drivers, shop leads, and tech creators can apply for recurring cash commissions at https://app.flatratemaster.com/partner/apply.

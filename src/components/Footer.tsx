@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   APP_URL,
   getPartnerApplyUrl,
@@ -33,7 +34,7 @@ export default function Footer() {
 
         <nav
           aria-label="Footer"
-          className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate-300"
+          className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-slate-300"
         >
           <a href={APP_URL} className="transition-colors hover:text-white">
             Open App
@@ -44,15 +45,27 @@ export default function Footer() {
           >
             Sign In
           </a>
-          <a
-            href="#how-it-works"
+          <Link
+            href="/#how-it-works"
             className="transition-colors hover:text-white"
           >
             How It Works
-          </a>
-          <a href="#pricing" className="transition-colors hover:text-white">
+          </Link>
+          <Link
+            href="/flat-rate-pay-audit"
+            className="transition-colors hover:text-white"
+          >
+            Pay Audit Guide
+          </Link>
+          <Link href="/trades" className="transition-colors hover:text-white">
+            Trades
+          </Link>
+          <Link href="/#pricing" className="transition-colors hover:text-white">
             Pricing
-          </a>
+          </Link>
+          <Link href="/#faq" className="transition-colors hover:text-white">
+            FAQ
+          </Link>
           <a
             href={getPartnerApplyUrl()}
             className="font-semibold text-emerald-400 transition-colors hover:text-emerald-300"
@@ -64,6 +77,24 @@ export default function Footer() {
             className="transition-colors hover:text-white"
           >
             Partner Portal
+          </a>
+          <a
+            href={`${APP_URL}/privacy`}
+            className="transition-colors hover:text-white"
+          >
+            Privacy
+          </a>
+          <a
+            href={`${APP_URL}/terms`}
+            className="transition-colors hover:text-white"
+          >
+            Terms
+          </a>
+          <a
+            href={`${APP_URL}/refund`}
+            className="transition-colors hover:text-white"
+          >
+            Refund Policy
           </a>
           <a
             href={MOTOPHILE_MERCH_URL}

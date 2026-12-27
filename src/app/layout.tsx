@@ -15,9 +15,34 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://flatratemaster.com"),
-  title: "Flat Rate Master | Track Your Flagged Hours & Audit Every Paycheck",
+  title: {
+    default: "Flat Rate Master | Track Your Flagged Hours & Audit Every Paycheck",
+    template: "%s | Flat Rate Master",
+  },
   description:
     "Built for flat-rate technicians. Snap or log ROs in seconds, track your pay period privately on your phone, and audit your shop pay sheet before payday. Free 14-day Pro trial.",
+  applicationName: "Flat Rate Master",
+  authors: [{ name: "Motophile LLC", url: "https://flatratemaster.com" }],
+  creator: "Motophile LLC",
+  publisher: "Motophile LLC",
+  category: "BusinessApplication",
+  alternates: {
+    canonical: "/",
+    types: {
+      "text/plain": "https://flatratemaster.com/llms.txt",
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   keywords: [
     "flat rate tracker",
     "RO scanner",
@@ -32,6 +57,7 @@ export const metadata: Metadata = {
       "Snap or log ROs in seconds, track your pay period privately on your phone, and audit your shop pay sheet before payday. Free 14-day Pro trial.",
     url: "https://flatratemaster.com",
     siteName: "Flat Rate Master",
+    locale: "en_US",
     type: "website",
   },
   twitter: {
